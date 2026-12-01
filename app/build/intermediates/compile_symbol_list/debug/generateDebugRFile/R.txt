@@ -1,0 +1,2 @@
+int xml midi_device_info 0x0
+int xml usb_device_filter 0x0

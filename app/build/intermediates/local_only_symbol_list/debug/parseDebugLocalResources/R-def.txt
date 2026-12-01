@@ -1,0 +1,4 @@
+R_DEF: Internal format may change without notice
+local
+xml midi_device_info
+xml usb_device_filter

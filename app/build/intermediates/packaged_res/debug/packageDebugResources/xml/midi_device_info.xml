@@ -1,0 +1,11 @@
+<devices>
+    <device
+        name="M-Audio Oxygen 8 (USB bridge)"
+        manufacturer="M-Audio"
+        product="Oxygen 8"
+        version="1"
+        private="false">
+        <input-port name="MIDI input" />
+        <output-port name="MIDI output" />
+    </device>
+</devices>

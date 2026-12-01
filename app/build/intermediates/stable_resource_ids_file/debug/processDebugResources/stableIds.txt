@@ -1,0 +1,2 @@
+com.example.oxygen8bridge:xml/usb_device_filter = 0x7f010001
+com.example.oxygen8bridge:xml/midi_device_info = 0x7f010000

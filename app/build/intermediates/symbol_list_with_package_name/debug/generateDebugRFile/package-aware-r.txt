@@ -1,0 +1,3 @@
+com.example.oxygen8bridge
+xml midi_device_info
+xml usb_device_filter

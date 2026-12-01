@@ -1,0 +1,95 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.oxygen8bridge"
+4    android:versionCode="1"
+5    android:versionName="0.1" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="23"
+8-->INJECTED
+9        android:targetSdkVersion="28" />
+9-->INJECTED
+10
+11    <uses-feature
+11-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:3:5-5:35
+12        android:name="android.hardware.usb.host"
+12-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:4:9-49
+13        android:required="true" />
+13-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:5:9-32
+14    <uses-feature
+14-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:7:5-9:35
+15        android:name="android.software.midi"
+15-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:8:9-45
+16        android:required="true" />
+16-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:9:9-32
+17
+18    <application
+18-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:11:5-51:19
+19        android:allowBackup="false"
+19-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:12:9-36
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+21-->INJECTED
+22        android:label="Oxygen 8 MIDI Bridge"
+22-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:13:9-45
+23        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+23-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:14:9-72
+24        <activity
+24-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:16:9-33:20
+25            android:name="com.example.oxygen8bridge.MainActivity"
+25-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:17:13-41
+26            android:exported="true" >
+26-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:18:13-36
+27            <intent-filter>
+27-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:20:13-23:29
+28                <action android:name="android.intent.action.MAIN" />
+28-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:21:17-69
+28-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:21:25-66
+29
+30                <category android:name="android.intent.category.LAUNCHER" />
+30-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:22:17-77
+30-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:22:27-74
+31            </intent-filter>
+32            <intent-filter>
+32-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:25:13-27:29
+33                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
+33-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:26:17-90
+33-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:26:25-87
+34            </intent-filter>
+35
+36            <meta-data
+36-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:29:13-31:61
+37                android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
+37-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:30:17-79
+38                android:resource="@xml/usb_device_filter" />
+38-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:31:17-58
+39        </activity>
+40
+41        <service
+41-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:35:9-49:19
+42            android:name="com.example.oxygen8bridge.OxygenMidiService"
+42-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:36:13-46
+43            android:exported="true"
+43-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:38:13-36
+44            android:label="M-Audio Oxygen 8"
+44-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:37:13-45
+45            android:permission="android.permission.BIND_MIDI_DEVICE_SERVICE" >
+45-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:39:13-77
+46            <intent-filter>
+46-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:41:13-43:29
+47                <action android:name="android.media.midi.MidiDeviceService" />
+47-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:42:17-79
+47-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:42:25-76
+48            </intent-filter>
+49
+50            <meta-data
+50-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:45:13-47:60
+51                android:name="android.media.midi.MidiDeviceService"
+51-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:46:17-68
+52                android:resource="@xml/midi_device_info" />
+52-->/data/data/com.termux/files/home/projects/Oxygen8AndroidBridge/app/src/main/AndroidManifest.xml:47:17-57
+53        </service>
+54    </application>
+55
+56</manifest>
